@@ -83,7 +83,8 @@ SUM(FATO_MINISTRACAO[carga_horaria])
 - GitHub
 
 ## Estrutura do projeto
-````
+
+```
 dio-powerbi-star-schema-professores/
 │
 ├── README.md
@@ -94,7 +95,7 @@ dio-powerbi-star-schema-professores/
 │
 └── powerbi/
     └── Projeto_Star_Schema_Professores.pbix
-````
+```
 ## Observações
 
 Os dados utilizados no projeto são dados simulados para fins acadêmicos e de demonstração da modelagem dimensional.
