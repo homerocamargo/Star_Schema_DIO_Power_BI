@@ -30,7 +30,7 @@ Cada registro da `FATO_MINISTRACAO` representa uma **ministração de uma discip
 
 ## Estrutura do Star Schema
 
-![Modelo Star Schema](imagens/modelo-star-schema.png)
+![Modelo Star Schema](imagens/ModeloStarSchemaP.png)
 
 ## Relatório Power BI
 
@@ -49,7 +49,7 @@ Principais análises:
 - Ministrações por Curso
 - Análise por período/ano
 
-![Dashboard Power BI](imagens/dashboard.png)
+![Dashboard Power BI](imagens/DashboardStarSchemaP.png)
 
 ## Medidas DAX
 
